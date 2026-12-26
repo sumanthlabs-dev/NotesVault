@@ -19,9 +19,9 @@ Many students start preparing for exams at the last moment and often struggle to
 
 * Python
 * Flask
-* SQLite
+* MySQL
 * HTML
 * Tailwind CSS
 * JavaScript
-* Render (Deployment)
+* AWS (Deployment)
 
